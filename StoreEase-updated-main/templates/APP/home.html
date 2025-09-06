@@ -1,0 +1,66 @@
+{% extends "base.html" %}
+
+{% block content %}
+<section style="padding: 20px; line-height:1.8;">
+    <h1 style="font-size:2.5em; color:#2c3e50; margin-bottom:10px;">
+        Welcome to MyProject 🎉
+    </h1>
+    <p style="font-size:1.2em; color:#555;">
+        Discover the best products at unbeatable prices. We’re here to make your shopping
+        experience smooth, secure, and exciting! 🚀
+    </p>
+
+    <hr style="margin:30px 0;">
+
+    <h2 style="color:#34495e;">✨ Why Choose Us?</h2>
+    <ul style="list-style: none; padding:0;">
+        <li>✅ High-quality and modern products</li>
+        <li>✅ Affordable prices for every budget</li>
+        <li>✅ Fast and secure delivery</li>
+        <li>✅ 24/7 customer support 💬</li>
+    </ul>
+
+    <h2 style="color:#34495e; margin-top:30px;">🔥 Special Offers</h2>
+    <p>
+        🎁 Limited-time discounts on top products. Don’t miss out on amazing deals!
+        Check out the <a href="{% url 'products' %}" style="color:#e74c3c; font-weight:bold;">Products Page</a>
+        now and grab your favorite items before the offer ends.
+    </p>
+
+    <h2 style="color:#34495e; margin-top:30px;">💬 What Our Customers Say</h2>
+    <blockquote style="background:#f9f9f9; border-left:5px solid #e67e22; padding:15px; margin:10px 0;">
+        "Best online shopping experience I’ve ever had! The products are amazing and delivery is fast."
+        <br><strong>– Sarah K.</strong>
+    </blockquote>
+    <blockquote style="background:#f9f9f9; border-left:5px solid #3498db; padding:15px; margin:10px 0;">
+        "Affordable, stylish, and high-quality. I’m definitely coming back for more!"
+        <br><strong>– Ahmed M.</strong>
+    </blockquote>
+
+    <h2 style="color:#34495e; margin-top:30px;">🚀 Latest News</h2>
+    <p>
+        Our website is live! 🎉 We’re working on exciting features like:
+    </p>
+    <ul>
+        <li>User authentication & secure checkout 🔐</li>
+        <li>Product categories & advanced filtering 📂</li>
+        <li>Contact forms & customer chat 💬</li>
+    </ul>
+    <p>Stay tuned for updates and new arrivals every week!</p>
+
+    <hr style="margin:30px 0;">
+
+    <h2 style="color:#34495e;">📞 Contact Us</h2>
+    <p>
+        Got questions? We’d love to hear from you!
+        📧 <a href="mailto:info@myproject.com">info@myproject.com</a>
+        ☎ +20 123 456 789
+    </p>
+
+    <div style="text-align:center; margin-top:40px;">
+        <a href="{% url 'products' %}" style="background:#27ae60; color:white; padding:15px 30px; border-radius:8px; text-decoration:none; font-size:1.2em; font-weight:bold;">
+            🛍️ Start Shopping Now
+        </a>
+    </div>
+</section>
+{% endblock content %}
